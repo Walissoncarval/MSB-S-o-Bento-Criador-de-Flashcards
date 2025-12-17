@@ -1,0 +1,105 @@
+/* =============================
+   ESTILO MÉTODO SÃO BENTO
+   Criador de Flashcards
+   Compatível com GitHub Pages
+================================*/
+
+body {
+  font-family: Arial, sans-serif;
+  background: #f3f4f7;
+  margin: 0;
+  padding: 20px;
+}
+
+.container {
+  max-width: 900px;
+  margin: auto;
+  background: white;
+  padding: 25px;
+  border-radius: 15px;
+  box-shadow: 0px 4px 10px #0002;
+}
+
+h1 {
+  text-align: center;
+  background: #26344f;
+  padding: 15px;
+  color: white;
+  border-radius: 12px;
+}
+
+label {
+  font-weight: bold;
+  margin-top: 15px;
+  color: #26344f;
+}
+
+input, textarea, select {
+  width: 100%;
+  padding: 10px;
+  margin-top: 5px;
+  border: 1px solid #bbb;
+  border-radius: 8px;
+  font-size: 15px;
+}
+
+button {
+  margin-top: 15px;
+  padding: 12px;
+  width: 100%;
+  font-size: 16px;
+  background: #26344f;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #3a4a6c;
+}
+
+/* VISUAL DO CARD GERADO */
+.preview-title {
+  font-size: 20px;
+  text-align: center;
+  color: #fff;
+  background: #26344f;
+  padding: 12px;
+  border-radius: 15px;
+  margin-top: 20px;
+}
+
+.card-box {
+  margin-top: 20px;
+  padding: 20px;
+  background: #fff;
+  border-radius: 15px;
+  box-shadow: 0px 3px 10px #0003;
+}
+
+.assunto-box {
+  background: #d9d9d9;
+  padding: 10px;
+  font-style: italic;
+  border-radius: 12px 12px 0 0;
+}
+
+.text-box {
+  background: #fff;
+  padding: 20px;
+  color: #26344f;
+}
+
+.footer-info {
+  margin-top: 25px;
+  font-size: 13px;
+  color: #26344f;
+  text-align: center;
+}
+
+@media (max-width: 768px) {
+  .container {
+    transform: scale(0.95);
+  }
+}

@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<title>Método São Bento – Criador de Flashcards</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+  <h1>Método São Bento – Criador de Flashcards</h1>
+
+  <label>Matéria</label>
+  <input id="materia">
+
+  <label>Assunto > Tópico</label>
+  <input id="assunto">
+
+  <label>Afirmação</label>
+  <textarea id="afirmacao"></textarea>
+
+  <label>Resposta (Certo / Errado)</label>
+  <input id="resposta">
+
+  <label>Dica</label>
+  <textarea id="dica"></textarea>
+
+  <label>Embasamento / Justificativa</label>
+  <textarea id="embasamento"></textarea>
+
+  <button onclick="salvarCard()">Salvar Flashcard</button>
+
+  <h2 style="text-align:center;margin-top:40px;color:#26344f">Flashcards Criados</h2>
+
+  <div id="lista"></div>
+
+  <hr><br>
+
+  <button onclick="exportar()">Exportar Flashcards (JSON)</button>
+
+  <label>Importar Flashcards</label>
+  <input type="file" accept=".json" onchange="importarArquivo(event)">
+  
+  <div class="footer-info">
+    Criado por Prof. W.Carvalho • Método São Bento – “et legere”
+  </div>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
